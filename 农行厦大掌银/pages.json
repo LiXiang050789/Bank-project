@@ -1,0 +1,142 @@
+{"pages": [
+		{
+			"path": "pages/index/simpleLogin",
+			"style": {
+				"navigationBarTitleText": "登录",
+				"navigationBarBackgroundColor": "#1e88e5",
+				"navigationBarTextStyle": "white",
+				"disableScroll": true
+			}
+		},
+		{
+			"path": "pages/home/home",
+			"style": {
+				"navigationBarTitleText": "主页",
+				"enablePullDownRefresh": true
+			}
+		},
+		{
+			"path": "pages/info/info",
+			"style": {
+				"navigationBarTitleText": "信息中心"
+			}
+		},
+		{
+			"path": "pages/info/infoDetail",
+			"style": {
+				"navigationBarTitleText": "信息详情",
+				"navigationBarBackgroundColor": "#FFFFFF",
+				"navigationBarTextStyle": "black"
+			}
+		},
+		{
+			"path": "pages/info/myInfo",
+			"style": {
+				"navigationBarTitleText": "我的信息",
+				"navigationBarBackgroundColor": "#FFFFFF",
+				"navigationBarTextStyle": "black"
+			}
+		},
+		{
+			"path": "pages/campus/campus",
+			"style": {
+				"navigationBarTitleText": "校园服务"
+			}
+		},
+		{
+			"path": "pages/mine/mine",
+			"style": {
+				"navigationBarTitleText": "我的"
+			}
+		},
+		{
+			"path": "pages/payment/payCode",
+			"style": {
+				"navigationBarTitleText": "付款",
+				"navigationBarBackgroundColor": "#00c6ff",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/index/hobbySelect",
+			"style": {
+				"navigationBarTitleText": "选择兴趣爱好",
+				"navigationBarBackgroundColor": "#1e88e5",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/home/activityDetail",
+			"style": {
+				"navigationBarTitleText": "活动详情",
+				"navigationBarBackgroundColor": "#1e88e5",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/finance/agriFinance",
+			"style": {
+				"navigationBarTitleText": "农行卡理财",
+				"navigationBarBackgroundColor": "#1e88e5",
+				"navigationBarTextStyle": "white"
+			}
+		},
+
+		{
+			"path": "pages/competition/competition",
+			"style": {
+				"navigationBarTitleText": "竞赛专区",
+				"navigationBarBackgroundColor": "#FFFFFF",
+				"navigationBarTextStyle": "black"
+			}
+		},
+		{
+			"path": "pages/home/notificationMethod",
+			"style": {
+				"navigationBarTitleText": "选择通知方式",
+				"navigationBarBackgroundColor": "#1e88e5",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/home/myActivityDetail",
+			"style": {
+				"navigationBarTitleText": "活动详情",
+				"navigationBarBackgroundColor": "#1e88e5",
+				"navigationBarTextStyle": "white"
+			}
+		}
+
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "农行厦大掌银",
+		"navigationBarBackgroundColor": "#FFFFFF",
+		"backgroundColor": "#F5F5F5"
+	},
+	"tabBar": {
+		"color": "#666666",
+		"selectedColor": "#1e88e5",
+		"backgroundColor": "#FFFFFF",
+		"borderStyle": "black",
+		"list": [
+			{
+				"pagePath": "pages/home/home",
+				"text": "主页"
+			},
+			{
+				"pagePath": "pages/info/info",
+				"text": "信息"
+			},
+			{
+				"pagePath": "pages/campus/campus",
+				"text": "校园"
+			},
+			{
+				"pagePath": "pages/mine/mine",
+				"text": "我的"
+			}
+		]
+	},
+	"uniIdRouter": {}
+}

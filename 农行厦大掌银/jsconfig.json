@@ -1,0 +1,30 @@
+{
+  "vueCompilerOptions": {
+    "globalTypesPath": "./global.d.ts"
+  },
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["*"]
+    },
+    "target": "esnext",
+    "module": "esnext",
+    "moduleResolution": "node",
+    "allowSyntheticDefaultImports": true,
+    "noImplicitAny": false,
+    "strict": false,
+    "typeRoots": ["."],
+    "types": ["uni-app"]
+  },
+  "include": [
+    "*.js", 
+    "*.vue", 
+    "pages/**/*.js", 
+    "pages/**/*.vue", 
+    "components/**/*.js", 
+    "components/**/*.vue",
+    "uni-app.d.ts",
+    "global.d.ts"
+  ],
+  "exclude": ["node_modules"]
+}

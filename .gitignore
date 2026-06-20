@@ -1,0 +1,4 @@
+node_modules/
+*.db
+.hbuilderx/
+uniCloud-aliyun/.uncode/

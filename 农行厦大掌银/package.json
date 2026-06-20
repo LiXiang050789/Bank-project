@@ -1,0 +1,32 @@
+{
+  "name": "agri-bank-xmu-app",
+  "version": "1.0.0",
+  "description": "农行厦大掌银应用",
+  "main": "main.js",
+  "scripts": {
+    "dev": "uni -p mp-weixin",
+    "build": "uni build -p mp-weixin"
+  },
+  "dependencies": {
+    "@dcloudio/uni-app": "^3.0.0-alpha-4080220250929001",
+    "@dcloudio/uni-ui": "^1.4.2",
+    "vue": "^2.6.14"
+  },
+  "devDependencies": {
+    "@dcloudio/types": "^3.3.2",
+    "@dcloudio/uvm": "^0.3.1",
+    "typescript": "^5.9.3",
+    "vue-tsc": "^3.1.0"
+  },
+  "browserslist": [
+    "Android >= 4.4",
+    "ios >= 9.0"
+  ],
+  "uni-app": {
+    "scripts": {
+      "mp-weixin": {
+        "title": "农行厦大掌银"
+      }
+    }
+  }
+}

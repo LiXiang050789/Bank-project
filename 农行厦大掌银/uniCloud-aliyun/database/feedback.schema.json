@@ -1,0 +1,37 @@
+{
+  "bsonType": "object",
+  "required": ["username", "studentId", "grade"],
+  "permission": {
+    "read": true,
+    "create": true,
+    "update": true,
+    "delete": true
+  },
+  "properties": {
+    "_id": {
+      "description": "ID，系统自动生成"
+    },
+    "username": {
+      "bsonType": "string",
+      "description": "用户姓名",
+      "title": "用户名"
+    },
+    "studentId": {
+      "bsonType": "string",
+      "description": "学号",
+      "title": "学号"
+    },
+    "grade": {
+      "bsonType": "string",
+      "description": "年级",
+      "title": "年级"
+    },
+    "createTime": {
+      "bsonType": "timestamp",
+      "description": "创建时间",
+      "defaultValue": {
+        "$env": "now"
+      }
+    }
+  }
+}
